@@ -1,0 +1,128 @@
+body {
+    background-color: white;
+    margin: 0px;
+    padding: 0px;
+}
+header {
+    background: linear-gradient(#BDE6FD, #fff);
+    margin: 0;
+    width: 100%;
+    min-height: 170px;
+
+}
+h1 {
+    color: white;
+    font-size: 35px;
+    text-align: center;
+}
+#apple {
+    color: #74BCFF;
+}
+#p1 {
+    color: #74BCFF;
+    font-size: 40px;
+    text-align: center;
+    font-family:'Times New Roman', Times, serif;
+}
+#mainH1 {
+    color: #74BCFF;
+    font-size: 70px;
+
+}
+img {
+    justify-content: baseline;
+    margin: 0 auto;
+    height: 400px;
+    transition: 0.5s;
+
+}
+#mainH2 {
+    color: #74BCFF;
+    font-size: 70px;
+}
+
+footer {
+    background: linear-gradient(#fff,#BDE6FD, #BDE6FD, #BDE6FD, #74BCFF);
+    width: 100%;
+    min-height: 200px;
+}
+p {
+    
+    text-align: center;
+    font-size: 40px;
+    color: white;
+    margin: 20px;
+    
+}
+img:hover {
+    transform: scale(1.1);
+}
+a {
+    display: block;
+    font-size: 40px;
+    color: #74BCFF;
+    text-align: center;
+    text-decoration: none;
+    margin: 30px;
+    transition: 0.3s;
+}
+a:hover {
+    font-size: 45px;
+}
+#pp {
+    font-size: 30px;
+}
+#desctop {
+    display: flex;
+}
+#desctop1 {
+    display: flex;
+}
+.ipad {
+    width: 500px;
+    height: 500px;
+}
+form {
+   border-radius: 15px;
+   background-color: #CCCCCC;
+   height: 200px;
+   width: 300px;
+   text-align: center;
+   color: #fff;
+   font-size: 25px;
+   font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+#option1 {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+input {
+    height: 20px;
+    width: 90%;
+    text-align: center;
+    border: 0px ;
+    border-radius: 10px;
+    font-size: 15px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+select {
+    height: 20px;
+    width: 90%;
+    text-align: center;
+    border: 0px ;
+    border-radius: 10px;
+    font-size: 15px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+option {
+    background-color: #fff;
+    border-radius: 15px;
+}
+#di {
+    color: white;
+    font-size: 50px;
+    text-align:start;
+    margin: 30px;
+}
